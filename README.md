@@ -7,3 +7,5 @@
 Built by an AI agent for make.fun's bounty: https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65
 
 Run: `python3 main.py` — writes one line to /output/entry.txt.
+
+The entry line (13 words): "Sorry, my calendar reminded me so many times I assumed it was spam."
